@@ -87,7 +87,7 @@ const StudentComponent = () => {
         }
 
         if(lastName.trim()){
-            errorsCopy.firstName='';
+            errorsCopy.lastName='';
         }else{
             errorsCopy.lastName='Last name is required';
             valid = false;
